@@ -1,0 +1,56 @@
+body {
+    background-image: url();
+}
+.dl {
+    background-color: black;
+    height: 3px;
+    width: 100%;
+}
+.main {
+    max-width: 960px;
+    margin: 20%;
+    padding: 5%;
+    display: grid;
+    grid-template-rows: 4fr 1fr 10fr 5fr 1fr 10fr 5fr;
+    gap: 20px;
+    background-color: lightgray;
+}
+.m1 {
+    display: grid;
+    grid-template-columns: 1fr 6fr 1fr;
+}
+.logo-area {
+    padding: 20px;
+}
+.logo {
+    width: 50px;
+    aspect-ratio: 1 / 1;
+    border: 1px solid black;
+    border-radius: 25%;
+}
+.about {
+    padding: 20px;
+}
+.box {
+    background-color: beige;
+    border-radius: 10%;
+}
+.article {
+    text-align: justify;
+}
+.row1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.row2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+
+footer {
+    height: 250px;
+    background-color: gray;
+}
