@@ -1,5 +1,7 @@
 body {
-    background-image: url();
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7Mcd3flwcs6NrP0uS4vfzAhYNZkjr6L0EwvCh2QPMHmtOYNF6gFZpaJg&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;
     font-family: 'Times New Roman', Times, serif;
 }
 .dl {
@@ -62,6 +64,18 @@ body {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 30px;
+}
+
+
+.sup-icon {
+    position: fixed;
+    bottom: 50px;
+    left: 50px;
+    width: 50px;
+    height: 50px;
+    background-image: url(./assets/qm.png);
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 
